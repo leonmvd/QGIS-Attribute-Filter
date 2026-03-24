@@ -10,6 +10,14 @@ A QGIS 4 plugin that provides a dockable panel for filtering multiple vector lay
 - Collapsible options panel keeps the UI compact when docked
 - Filters are cleared automatically when you change the active field
 
+## Install
+
+1. Download the zip here: https://github.com/leonmvd/QGIS-Attribute-Filter/releases/download/v1/QGIS-Attribute-Filter-main.zip or clone the repository and put the files in your QGIS profile
+2. Open QGIS --> Plugins --> Manage and install Plugins
+3. Go to install from ZIP
+4. Choose the zip file
+5. The panel should open automatically. If not: Go to View --> Panels --> Attribute Filter Panel
+
 ## Usage
 
 1. Open the panel via **View → Panels → Attribute Filter**

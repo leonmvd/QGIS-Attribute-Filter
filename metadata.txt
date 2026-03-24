@@ -1,0 +1,19 @@
+[general]
+name=Attribute Filter
+qgisMinimumVersion=4.0
+qgisMaximumVersion=4.99
+description=Filter multiple layers by any attribute field from a dockable panel
+version=1.0.0
+author=Leon van der Meulen
+email=leon.van.der.meulen@rug.nl
+about=Dockable panel for filtering multiple vector layers by a shared attribute field. Pick a source layer and field to populate a value list, check the target layers, then click a value to apply a subset string filter to all selected layers simultaneously. Includes a collapsible options panel to keep the UI compact.
+tracker=https://github.com/leonmvd/QGIS-Attribute-Filter/issues
+repository=https://github.com/leonmvd/QGIS-Attribute-Filter
+homepage=https://github.com/leonmvd/QGIS-Attribute-Filter
+hasProcessingProvider=no
+tags=filter,attribute,subset,floor,layers
+category=Vector
+icon=icon.svg
+license=GPL-2.0-or-later
+experimental=True
+deprecated=False
